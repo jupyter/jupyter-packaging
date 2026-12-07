@@ -8,9 +8,11 @@ import tomlkit
 from deprecation import deprecated
 from setuptools.build_meta import build_sdist as orig_build_sdist
 from setuptools.build_meta import build_wheel as orig_build_wheel
-from setuptools.build_meta import get_requires_for_build_sdist  # noqa
-from setuptools.build_meta import get_requires_for_build_wheel  # noqa
-from setuptools.build_meta import prepare_metadata_for_build_wheel  # noqa
+from setuptools.build_meta import (  # noqa
+    get_requires_for_build_sdist,
+    get_requires_for_build_wheel,
+    prepare_metadata_for_build_wheel,
+)
 
 from jupyter_packaging.setupbase import __version__
 
